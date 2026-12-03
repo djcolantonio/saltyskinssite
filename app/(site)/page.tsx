@@ -63,6 +63,46 @@ export default function HomePage() {
 
       {/* Upcoming Retreats */}
       <section id="upcoming-retreats" className="bg-sandLight px-6 py-20 md:py-24">
+        <div className="mx-auto mb-16 max-w-6xl">
+          <div className="text-center">
+            <p className="label-caps mb-3">Now Accepting Applications</p>
+            <h2 className="font-serif text-4xl font-light md:text-5xl">
+              Upcoming <span className="italic">Retreats</span>
+            </h2>
+          </div>
+          <Link
+            href="/morocco"
+            className="group mt-12 grid overflow-hidden border border-sand/50 bg-cream md:grid-cols-5"
+          >
+            <div className="relative min-h-[320px] md:col-span-3 md:min-h-[460px]">
+              <Image
+                src="/images/morocco/hero-golden-hour.jpg"
+                alt="Golden hour on Morocco's Atlantic coast"
+                fill
+                className="object-cover transition-transform duration-700 group-hover:scale-105"
+                sizes="(min-width: 768px) 60vw, 100vw"
+              />
+              <span className="absolute left-5 top-5 bg-cream/90 px-3 py-1.5 text-[10px] uppercase tracking-widest2 text-ink">
+                New &middot; 2027
+              </span>
+            </div>
+            <div className="flex flex-col justify-center px-8 py-12 md:col-span-2 md:px-12">
+              <p className="label-caps">Tamraght, Morocco</p>
+              <h3 className="mt-3 font-serif text-5xl font-light leading-none">
+                Morocco
+              </h3>
+              <p className="mt-3 font-serif text-2xl italic text-sea">
+                Where the desert meets the sea
+              </p>
+              <p className="mt-6 text-sm leading-relaxed text-ink/75">
+                Surf Taghazout Bay, practice on a rooftop above the Atlantic,
+                and sleep behind carved cedar doors in a handcrafted Moroccan
+                surfhouse. Mint tea, sandy dunes, fire-pit nights.
+              </p>
+              <span className="btn-outline mt-8 self-start">Explore the Retreat</span>
+            </div>
+          </Link>
+        </div>
         <div className="relative mx-auto max-w-3xl overflow-hidden border border-sand/50 bg-gradient-to-br from-cream via-cream to-sandLight px-8 py-20 text-center md:py-24">
           <div aria-hidden="true" className="pointer-events-none absolute inset-3 border border-sand/30 md:inset-4" />
           <svg aria-hidden="true" viewBox="0 0 80 48" fill="none" className="mx-auto mb-8 h-12 w-20 text-sandDark">
@@ -70,7 +110,7 @@ export default function HomePage() {
           </svg>
           <h2 className="font-serif font-light text-ink">
             <span className="block text-7xl leading-none tracking-tight md:text-8xl">2027</span>{" "}
-            <span className="mt-2 block text-4xl leading-tight md:text-5xl">Retreats</span>{" "}
+            <span className="mt-2 block text-4xl leading-tight md:text-5xl">More Retreats</span>{" "}
             <span className="mt-6 block text-3xl italic text-sea md:text-4xl">Coming Soon</span>
           </h2>
           <div aria-hidden="true" className="mx-auto mt-10 flex items-center justify-center gap-3 text-sandDark">

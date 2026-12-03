@@ -9,6 +9,7 @@ const navLinks = [
 ];
 
 const navLinksAfterRecaps = [
+  { href: "/morocco", label: "Morocco" },
   { href: "/application", label: "Application" },
   { href: "/private-clients", label: "Private Clients" },
   { href: "/blog", label: "Blog" },
@@ -28,6 +29,7 @@ const MOBILE_PRIMARY = [
 ];
 
 const MOBILE_MORE = [
+  { href: "/morocco", label: "Morocco Retreat" },
   { href: "/application", label: "Application" },
   { href: "/shop", label: "Shop" },
 ];

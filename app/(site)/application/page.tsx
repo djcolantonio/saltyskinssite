@@ -5,6 +5,7 @@ import { useState } from "react";
 const RETREATS = [
   { value: "upstate-ny", label: "Upstate, NY (date TBA)" },
   { value: "el-salvador-2027", label: "El Salvador, Feb 6–11, 2027" },
+  { value: "morocco-2027", label: "Morocco, 2027 (dates TBA)" },
   { value: "other", label: "Not sure yet / future retreat" },
 ];
 

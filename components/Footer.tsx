@@ -3,6 +3,7 @@ import Link from "next/link";
 const exploreLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
+  { href: "/morocco", label: "Morocco Retreat" },
   { href: "/el-salvador-recap", label: "El Salvador Recap" },
   { href: "/application", label: "Application" },
   { href: "/contact", label: "Contact" },

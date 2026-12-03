@@ -5,6 +5,14 @@ import { getCrmSupabase } from "@/lib/crmSupabase";
 const TO_EMAIL = "ssyogaretreats@gmail.com";
 const FROM_EMAIL = "Salty Skins Website <notifications@saltyskinsyoga.com>";
 
+// The form posts short codes; store and email the readable retreat name.
+const RETREAT_LABELS: Record<string, string> = {
+  "upstate-ny": "Upstate, NY",
+  "el-salvador-2027": "El Salvador, Feb 6-11, 2027",
+  "morocco-2027": "Morocco, May 2027",
+  other: "Not sure yet / future retreat",
+};
+
 const REQUIRED_FIELDS = [
   "fullName",
   "email",
@@ -41,6 +49,8 @@ export async function POST(req: NextRequest) {
     );
   }
 
+  const retreatName = RETREAT_LABELS[body.retreat] ?? body.retreat;
+
   console.log("New retreat application:", {
     fullName: body.fullName,
     email: body.email,
@@ -58,7 +68,7 @@ export async function POST(req: NextRequest) {
       phone: body.phone,
       date_of_birth: body.dateOfBirth,
       instagram: body.instagram,
-      retreat: body.retreat,
+      retreat: retreatName,
       room_preference: body.roomPreference,
       experience_level: body.experienceLevel,
       dietary: body.dietary,
@@ -89,14 +99,14 @@ export async function POST(req: NextRequest) {
       from: FROM_EMAIL,
       to: TO_EMAIL,
       replyTo: body.email,
-      subject: `New retreat application from ${body.fullName}`,
+      subject: `New ${retreatName} application from ${body.fullName}`,
       text: [
         `Name: ${body.fullName}`,
         `Email: ${body.email}`,
         `Phone: ${body.phone}`,
         `Date of birth: ${body.dateOfBirth}`,
         `Instagram: ${body.instagram}`,
-        `Retreat: ${body.retreat}`,
+        `Retreat: ${retreatName}`,
         `Room preference: ${body.roomPreference}`,
         `Experience level: ${body.experienceLevel}`,
         `Dietary restrictions: ${body.dietary}`,

@@ -90,7 +90,7 @@ export default function MoroccoRetreatPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative flex min-h-screen items-end overflow-hidden text-white">
+      <section className="relative flex min-h-[78svh] items-center overflow-hidden text-white md:min-h-[calc(100vh-86px)]">
         <Image
           src={`${IMG}/hero-golden-hour.jpg`}
           alt="Golden hour over the cliffs and beach of Morocco's Atlantic coast"
@@ -100,20 +100,20 @@ export default function MoroccoRetreatPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/40 to-ink/10" />
         <div className="absolute inset-0 bg-gradient-to-r from-ink/70 via-ink/30 to-transparent" />
-        <div className="relative z-10 mx-auto w-full max-w-6xl px-6 pb-20 pt-40 md:pb-28">
+        <div className="relative z-10 mx-auto w-full max-w-6xl px-6 py-14 md:py-24">
           <p className="label-caps text-sand">Salty Skins Retreats &middot; May 2027</p>
-          <h1 className="mt-5 font-serif text-6xl font-light leading-[0.95] md:text-8xl">
+          <h1 className="mt-4 font-serif text-6xl font-light leading-[0.95] md:text-8xl">
             Morocco
           </h1>
           <p className="mt-4 font-serif text-3xl font-light italic text-sand md:text-4xl">
             Where the desert meets the sea
           </p>
-          <p className="mt-8 max-w-xl text-lg font-light text-white/80">
+          <p className="mt-6 max-w-xl text-base font-light text-white/80 md:mt-8 md:text-lg">
             A week of surf, movement, and ritual in Tamraght, a fishing village
             on the Atlantic coast just north of Agadir. Handcrafted rooms. Rooftop sunsets. Mint tea
             and salt water. Come home to yourself.
           </p>
-          <div className="mt-10 flex flex-wrap gap-4">
+          <div className="mt-8 flex flex-wrap gap-4 md:mt-10">
             <Link href="/application" className="btn-solid">
               Apply for Morocco
             </Link>

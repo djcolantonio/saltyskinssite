@@ -22,15 +22,15 @@ const navLinksAfterRecaps = [
 // nav stays a single tidy row instead of wrapping into a messy grid.
 const MOBILE_PRIMARY = [
   { href: "/", label: "Home" },
-  { href: "/private-clients", label: "Private Clients" },
+  { href: "/morocco", label: "Morocco Retreat" },
+  { href: "/application", label: "Application" },
   { href: "/about", label: "About" },
-  { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ];
 
 const MOBILE_MORE = [
-  { href: "/morocco", label: "Morocco Retreat" },
-  { href: "/application", label: "Application" },
+  { href: "/private-clients", label: "Private Clients" },
+  { href: "/blog", label: "Blog" },
   { href: "/shop", label: "Shop" },
 ];
 

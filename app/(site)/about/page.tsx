@@ -13,18 +13,7 @@ export default function AboutPage() {
         sunshine, the hearts behind every Salty Skins retreat.
       </p>
 
-      <div className="relative mx-auto mt-12 aspect-[16/10] w-full max-w-2xl overflow-hidden">
-        <Image
-          src="/images/about/km-sitting.jpg"
-          alt="Karina and Marci"
-          sizes="(max-width: 720px) calc(100vw - 48px), 672px"
-          priority
-          fill
-          className="object-cover"
-        />
-      </div>
-
-      <div className="mt-16">
+      <div className="mt-14">
         <h2 className="font-serif text-2xl">Who We Are</h2>
         <p className="mt-4 text-ink/80">
           With big smiles and even bigger hearts, Marci and Karina have come

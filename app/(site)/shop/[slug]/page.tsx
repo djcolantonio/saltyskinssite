@@ -14,6 +14,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
   const [zoomed, setZoomed] = useState(false);
   const [hoverZoom, setHoverZoom] = useState(false);
   const [zoomOrigin, setZoomOrigin] = useState("50% 50%");
+  const [view, setView] = useState<"front" | "back">("front");
 
   function handleZoomMove(e: React.MouseEvent<HTMLDivElement>) {
     const rect = e.currentTarget.getBoundingClientRect();
@@ -49,6 +50,12 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     setTimeout(() => setAdded(false), 1500);
   }
 
+  const photos = [
+    { key: "front" as const, src: product.image, label: "Front" },
+    ...(product.backImage ? [{ key: "back" as const, src: product.backImage, label: "Back" }] : []),
+  ];
+  const currentPhoto = photos.find((p) => p.key === view) ?? photos[0];
+
   const otherProducts = products.filter((p) => p.slug !== product.slug).slice(0, 4);
 
   return (
@@ -58,6 +65,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
       </Link>
 
       <div className="mt-8 grid gap-12 md:grid-cols-2">
+        <div>
         <button
           type="button"
           onClick={() => setZoomed(true)}
@@ -65,8 +73,8 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
           aria-label="Enlarge photo"
         >
           <Image
-            src={product.image}
-            alt={product.name}
+            src={currentPhoto.src}
+            alt={`${product.name}, ${currentPhoto.label.toLowerCase()}`}
             fill
             className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
             priority
@@ -75,6 +83,27 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             Click to enlarge
           </span>
         </button>
+        {photos.length > 1 && (
+          <div className="mt-3 flex gap-3">
+            {photos.map((p) => (
+              <button
+                key={p.key}
+                type="button"
+                onClick={() => setView(p.key)}
+                aria-label={`Show ${p.label.toLowerCase()}`}
+                className={`relative aspect-[3/4] w-20 overflow-hidden bg-cream ring-1 transition ${
+                  view === p.key ? "ring-sand" : "ring-black/10 opacity-70 hover:opacity-100"
+                }`}
+              >
+                <Image src={p.src} alt="" fill className="object-cover" sizes="80px" />
+                <span className="absolute inset-x-0 bottom-0 bg-cream/85 py-0.5 text-[9px] uppercase tracking-widest2 text-ink">
+                  {p.label}
+                </span>
+              </button>
+            ))}
+          </div>
+        )}
+        </div>
 
         <div>
           <p className="label-caps">Salty Skins Collection</p>
@@ -152,7 +181,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             }`}
           >
             <Image
-              src={product.image}
+              src={currentPhoto.src}
               alt={product.name}
               fill
               className="object-contain transition-transform duration-150 ease-out"

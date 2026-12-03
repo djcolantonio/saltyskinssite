@@ -3,6 +3,8 @@ export type Product = {
   name: string;
   price: number;
   image: string;
+  /** Optional back-of-garment photo, shown on hover and on the product page. */
+  backImage?: string;
   blurb?: string;
   sizes: string[];
 };
@@ -10,6 +12,46 @@ export type Product = {
 const SIZES = ["XS", "S", "M", "L", "XL"];
 
 export const products: Product[] = [
+  {
+    slug: "burn-for-something-hoodie",
+    name: "Burn For Something Hoodie",
+    price: 70,
+    image: "/images/products/burn-for-something-hoodie-front.jpg",
+    backImage: "/images/products/burn-for-something-hoodie-back.jpg",
+    blurb:
+      "A sun-faded, paint-flecked hoodie in washed sage. A small gold flame on the chest, and on the back a lit match rising from a Salty Skins matchbox, wrapped in hibiscus beneath a crescent moon. Burn for something.",
+    sizes: SIZES,
+  },
+  {
+    slug: "poppy-field-t-shirt",
+    name: "Poppy Field T-Shirt",
+    price: 45,
+    image: "/images/products/poppy-field-tee-front.jpg",
+    backImage: "/images/products/poppy-field-tee-back.jpg",
+    blurb:
+      "A field of red poppies blooming under a golden moon, painted in watercolor drips on a soft stone-colored tee.",
+    sizes: SIZES,
+  },
+  {
+    slug: "in-bloom-t-shirt",
+    name: "In Bloom T-Shirt",
+    price: 45,
+    image: "/images/products/bloom-tee-front.jpg",
+    backImage: "/images/products/bloom-tee-back.jpg",
+    blurb:
+      "A boxy, vintage mineral-wash tee with a sun-crowned face in full bloom. Eyes closed, flowers in her hair, completely at peace.",
+    sizes: SIZES,
+  },
+  {
+    slug: "splatter-layered-long-sleeve",
+    name: "Splatter Layered Long Sleeve",
+    price: 45,
+    image: "/images/products/splatter-layered-long-sleeve-front.jpg",
+    backImage: "/images/products/splatter-layered-long-sleeve-back.jpg",
+    blurb:
+      "An abstract paint-splatter print on a washed cream body, layered over faded leopard sleeves. Boxy, cropped, and made to stand out.",
+    sizes: SIZES,
+  },
   {
     slug: "clear-mind-t-shirt",
     name: "Clear Mind T-Shirt",

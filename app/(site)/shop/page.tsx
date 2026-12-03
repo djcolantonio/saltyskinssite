@@ -47,8 +47,11 @@ function ProductCard({ product }: { product: Product }) {
   return (
     <div className="text-center">
       <Link href={`/shop/${product.slug}`}>
-        <div className="relative aspect-[3/4] w-full overflow-hidden bg-cream">
-          <Image src={product.image} alt={product.name} fill className="object-cover transition-transform duration-300 hover:scale-[1.03]" />
+        <div className="group relative aspect-[3/4] w-full overflow-hidden bg-cream">
+          <Image src={product.image} alt={product.name} fill className={`object-cover transition-all duration-300 group-hover:scale-[1.03] ${product.backImage ? "group-hover:opacity-0" : ""}`} />
+          {product.backImage && (
+            <Image src={product.backImage} alt={`${product.name}, back`} fill className="object-cover opacity-0 transition-all duration-300 group-hover:scale-[1.03] group-hover:opacity-100" />
+          )}
         </div>
         <h3 className="mt-4 text-sm hover:text-sand">{product.name}</h3>
       </Link>

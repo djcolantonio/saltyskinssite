@@ -83,11 +83,11 @@ export default function HomePage() {
                 sizes="(min-width: 768px) 60vw, 100vw"
               />
               <span className="absolute left-5 top-5 bg-cream/90 px-3 py-1.5 text-[10px] uppercase tracking-widest2 text-ink">
-                New &middot; 2027
+                New &middot; May 2027
               </span>
             </div>
             <div className="flex flex-col justify-center px-8 py-12 md:col-span-2 md:px-12">
-              <p className="label-caps">Tamraght, Morocco</p>
+              <p className="label-caps">Tamraght, Morocco &middot; May 2027</p>
               <h3 className="mt-3 font-serif text-5xl font-light leading-none">
                 Morocco
               </h3>
@@ -139,7 +139,7 @@ export default function HomePage() {
               icon={<MovementIcon />}
               number="01"
               title="Movement"
-              body="Yoga, Pilates, dance, and free exploration — every day begins and ends in the body."
+              body="Yoga, Pilates, dance, and free exploration. Every day begins and ends in the body."
             />
             <Pillar
               icon={<RitualIcon />}
@@ -163,7 +163,7 @@ export default function HomePage() {
           <p className="font-serif text-6xl leading-none text-sand/50">&ldquo;</p>
           <blockquote className="mt-2 font-serif text-3xl font-light italic leading-snug md:text-4xl">
             This wasn&rsquo;t just a trip. It was the reset I didn&rsquo;t know
-            I needed — and the community I didn&rsquo;t know I was missing.
+            I needed, and the community I didn&rsquo;t know I was missing.
           </blockquote>
           <p className="mt-8 label-caps text-sand/90">El Salvador Retreat, 2026</p>
         </div>

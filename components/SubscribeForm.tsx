@@ -31,7 +31,7 @@ export default function SubscribeForm() {
   if (status === "sent") {
     return (
       <p className="mx-auto mt-8 max-w-md text-sm text-white/90">
-        You&rsquo;re on the list — thanks for subscribing!
+        You&rsquo;re on the list. Thanks for subscribing!
       </p>
     );
   }
@@ -61,7 +61,7 @@ export default function SubscribeForm() {
       </form>
       {status === "error" && (
         <p className="mt-2 text-sm text-sand">
-          Something went wrong — please try again.
+          Something went wrong. Please try again.
         </p>
       )}
     </div>

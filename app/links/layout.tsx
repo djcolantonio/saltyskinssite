@@ -16,7 +16,7 @@ const jost = Jost({
 });
 
 export const metadata: Metadata = {
-  title: "Salty Skins Yoga — Links",
+  title: "Salty Skins Yoga | Links",
   description: "Everything Salty Skins Yoga, in one place.",
 };
 
